@@ -1,0 +1,59 @@
+.container {
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+}
+
+.headerBar {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.pageTitle {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+.resultText {
+    font-size: 1rem;
+    color: #666;
+}
+
+.highlight {
+    color: #000;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.productGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+@media (min-width: 1024px) {
+    .productGrid {
+        justify-content: flex-start;
+    }
+}
+
+.noResults {
+    width: 100%;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.noResults h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.noResults p {
+    color: #999;
+}

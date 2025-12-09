@@ -1,0 +1,171 @@
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+    gap: 60px;
+    min-height: 60vh;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.sidebarTitle {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menuItem {
+    font-size: 16px;
+    padding: 12px 0;
+    cursor: pointer;
+    color: #757575;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.menuItem:hover {
+    color: black;
+}
+
+.activeMenu {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.logout {
+    margin-top: 20px;
+    color: #d32f2f; /* สีแดงหม่นๆ ดูแพง */
+}
+
+.logout:hover {
+    color: #b71c1c;
+}
+
+/* --- Content Area --- */
+.content {
+    flex-grow: 1;
+}
+
+.sectionTitle {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+/* Profile Form */
+.formGroup {
+    margin-bottom: 20px;
+}
+
+.label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #757575;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #111;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s;
+}
+
+.input:focus {
+    outline: none;
+    border-color: black;
+    background-color: white;
+}
+
+.inputDisabled {
+    background-color: #f0f0f0;
+    color: #555;
+    cursor: not-allowed;
+    border: 1px solid #eee;
+}
+
+/* Password Section */
+.passwordSection {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+}
+
+.button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #333;
+}
+
+/* Wishlist Grid */
+.wishlistGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 30px;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 60px;
+    color: #999;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+        margin: 30px auto;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 20px;
+    }
+    
+    .sidebarTitle {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .wishlistGrid {
+        justify-items: center;
+    }
+}

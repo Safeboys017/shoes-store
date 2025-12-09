@@ -1,0 +1,183 @@
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.pageTitle {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.layout {
+    display: flex;
+    gap: 40px;
+}
+
+/* Left Column */
+.leftColumn {
+    flex: 3;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.sectionTitle {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.formGroup {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.formGroup label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.2s;
+    box-sizing: border-box; 
+}
+
+.input:focus {
+    outline: none;
+    border-color: black;
+}
+
+/* Credit Card Specific Styling */
+.creditCardBox {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.iconInput {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.cardIcon {
+    position: absolute;
+    right: 15px;
+    font-size: 20px;
+    color: #888;
+}
+
+.rowInputs {
+    display: flex;
+    gap: 15px;
+}
+
+.rowInputs .formGroup {
+    flex: 1;
+}
+
+/* Right Column (Summary) */
+.rightColumn {
+    flex: 2;
+}
+
+.summaryBox {
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 8px;
+    position: sticky;
+    top: 110px;
+}
+
+.itemList {
+    max-height: 250px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+    padding-right: 5px;
+}
+
+.itemRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.itemName {
+    display: block;
+    color: #333;
+}
+
+.itemQty {
+    font-size: 12px;
+    color: #777;
+}
+
+.divider {
+    height: 1px;
+    background-color: #ddd;
+    margin: 15px 0;
+}
+
+.priceRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.total {
+    font-size: 18px;
+    font-weight: 800;
+    color: black;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px solid #ddd;
+}
+
+.placeOrderBtn {
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 4px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.placeOrderBtn:hover {
+    background-color: #333;
+}
+
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+    .summaryBox {
+        position: static;
+    }
+}

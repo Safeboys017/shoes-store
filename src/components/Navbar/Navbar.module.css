@@ -1,0 +1,358 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+    background-color: white; 
+    z-index: 1000; 
+    padding: 0 40px; 
+    position: sticky; 
+    top: 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.container {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    height: 90px; 
+    max-width: 100%; 
+    margin: 0 auto;
+}
+
+/* --- Logo --- */
+.logo {
+    display: flex;
+    align-items: center;
+    z-index: 101; 
+}
+
+.logoimg {
+    height: 60px; 
+    width: auto;
+    margin-left: 0px;
+}
+
+/* --- Navigation Links --- */
+.links {
+    list-style: none;
+    display: flex;
+    gap: 25px; 
+    padding: 0;
+    margin: 0;
+    flex-grow: 1; 
+    justify-content: flex-start; 
+    padding-left: 50px; 
+    transition: all 0.5s ease;
+}
+
+.links li a {
+    text-decoration: none;
+    color: black;
+    font-family: Arial, sans-serif; 
+    font-weight: 600; 
+    font-size: 16px; 
+    transition: color 0.2s;
+}
+
+.link:hover {
+    text-decoration: underline;
+    text-underline-position: under;
+    text-decoration-thickness: 2px;
+}
+
+.linkActive {
+    text-decoration: underline;
+    text-underline-position: under;
+    text-decoration-thickness: 2px;
+}
+
+.saleLink {
+    color: #d32f2f !important;
+}
+
+/* --- Actions --- */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+    z-index: 100;
+}
+
+/* --- Search Bar --- */
+.searchWrapper {
+    position: relative; 
+    display: flex;
+    align-items: center;
+}
+
+.searchBar {
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5; 
+    border-radius: 20px; 
+    padding: 8px 15px;
+    width: 200px;
+    transition: width 0.3s ease;
+}
+
+.searchBar:focus-within {
+    width: 400px;
+}
+
+.searchIcon {
+    margin-right: 8px;
+    color: #555;
+}
+
+.searchtext {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+    color: #555; 
+}
+
+/* --- Search Suggestions Dropdown  --- */
+.suggestionsDropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1100;
+    margin-top: 10px;
+    overflow: hidden;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.suggestionItem {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-bottom: 1px solid #f9f9f9;
+}
+
+.suggestionItem:hover {
+    background-color: #f5f5f5;
+}
+
+.suggestionImage {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+    background-color: #eee;
+    border: 1px solid #eee;
+}
+
+.suggestionInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.suggestionModel {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.2;
+}
+
+.suggestionBrand {
+    font-size: 12px;
+    color: #888;
+    margin-top: 2px;
+    text-transform: uppercase;
+}
+
+/* --- Filter Button --- */
+.filterButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #333;
+    padding: 8px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+}
+
+.filterButton:hover {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+/* --- User Profile --- */
+.userProfile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+.username {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.username:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+.logoutBtn {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.3s;
+}
+
+.logoutBtn:hover {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+.loginBtn {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 15px;
+}
+
+.loginBtn:hover {
+    text-decoration: underline;
+}
+
+/* --- Bag Icon --- */
+.bagIconContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.actionIconBag {
+    color: black; 
+    cursor: pointer;
+    transition: transform 0.2s; 
+}
+
+.actionIconBag:hover {
+    transform: scale(1.1); 
+}
+
+/* cart */
+
+.globalCartBadge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red; 
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 5px; 
+    min-width: 18px; 
+    text-align: center;
+    line-height: 1.2;
+    z-index: 10;
+}
+
+/* --- Hamburger Menu --- */
+.hamburger {
+    display: none; 
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 101;
+    position: relative;
+    width: 30px;
+    height: 30px;
+}
+
+.lineOne, .lineTwo, .lineThree,
+.lineOneActive, .lineTwoActive, .lineThreeActive {
+    height: 2px;
+    width: 100%;
+    background-color: black;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .header { padding: 0; }
+    .container { padding: 0 20px; height: 70px; flex-wrap: nowrap; }
+    .logoimg { width: 100px; height: 80px; object-fit: contain;}
+    .actions { order: 2; z-index: 102; }
+    .hamburger { display: block; z-index: 1005; margin-top: -10px; }
+    
+    .links {
+        display: none; 
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-color: white;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding-top: 100px; 
+        padding-left: 20px;
+        transform: translateX(100%);
+        z-index: 999;
+    }
+
+    .links.linksOpen {
+        display: flex; 
+        transform: translateX(0); 
+    }
+    
+    .links li { width: 100%; padding: 10px 0; border-bottom: 1px solid #eee; }
+    .links li a { font-size: 18px; font-weight: 700; }
+    
+    .searchWrapper { width: 160px; }
+    .searchBar { width: 100%; padding: 6px 10px; transition: none; display: flex; }
+    .searchBar:focus-within { width: 100%; position: static; transform: none; box-shadow: none; padding: 6px 10px; z-index: 100; }
+    
+    /* ปรับตำแหน่ง Dropdown ในมือถือ */
+    .suggestionsDropdown { width: 100vw; left: -100px; top: 45px; } 
+
+    .lineOneActive { transform: rotate(-45deg) translate(-5px, 6px); }
+    .lineTwoActive { opacity: 0; transform: translateX(-20px); }
+    .lineThreeActive { transform: rotate(45deg) translate(-5px, -6px); }
+
+    .userProfile { display: none; } /* ซ่อนชื่อ user ในมือถือเพื่อประหยัดที่ */
+}
+
+@media screen and (max-width: 460px) {
+    .searchWrapper { width: 80px; }
+    .searchBar { width: 100%; }
+    .logoimg { display: none;}
+}

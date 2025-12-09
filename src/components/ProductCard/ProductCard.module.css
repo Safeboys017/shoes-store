@@ -1,0 +1,201 @@
+/* --- Card Container --- */
+.card {
+    width: 240px; 
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s, transform 0.3s;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.card:hover {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Image Section --- */
+.imageContainer {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    overflow: hidden; 
+    background-color: #f7f7f7;
+}
+
+.productImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+    transition: transform 0.3s;
+}
+
+.card:hover .productImage {
+    transform: none;
+}
+
+/* --- Condition Tag --- */
+.conditionTag {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    z-index: 10;
+    border-radius: 4px 0 0 4px;
+}
+
+.tagNew {
+    background-color: skyblue;
+    color: #333;
+}
+
+.tagUsed {
+    background-color: burlywood;
+    color: #333;
+}
+
+/* --- Details --- */
+.details {
+    padding: 12px 15px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.brand {
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+    margin: 0 0 2px 0;
+    text-transform: capitalize;
+}
+
+.model {
+    font-size: 13px;
+    color: #777;
+    margin: 0 0 10px 0;
+    overflow: hidden; 
+    white-space: nowrap; 
+    text-overflow: ellipsis; 
+}
+
+/* --- Price and Actions Row --- */
+.priceRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 5px;
+    margin-top: auto;
+}
+
+.priceInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.priceLabel {
+    font-size: 11px;
+    color: #999;
+    margin-bottom: 2px;
+}
+
+.priceValue {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.actionIconsGroup {
+    display: flex;
+    gap: 5px;
+}
+
+.actionButton {
+    position: relative; 
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+}
+
+.actionButton:hover {
+    background-color: #f0f0f0;
+}
+
+/* --- Icons --- */
+.actionIconCart {
+    color: #999;
+    transition: color 0.3s;
+}
+
+.actionButton:hover .actionIconCart {
+    color: #000; 
+}
+
+.actionIconCartActive {
+    color: black;
+    fill: black;
+    transform: none;
+}
+
+.actionIconFav {
+    color: #999; 
+    transition: color 0.3s, fill 0.3s;
+}
+
+.actionButton:hover .actionIconFav {
+    color: red; 
+}
+
+.actionIconFavActive {
+    color: red;
+    fill: red;
+    transform: none;
+}
+
+/* --- Cart Badge --- */
+.cartBadge {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    background-color: #ff4444;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 4px 4px 0;
+    padding: 2px 6px;
+    min-width: 25px;
+    text-align: center;
+    z-index: 2; 
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

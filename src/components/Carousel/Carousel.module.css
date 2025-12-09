@@ -1,0 +1,136 @@
+.carousel {
+  width: 100%;
+  height: 550px; 
+  margin: 0px auto;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15); 
+  background: #1a1a1a; 
+  position: relative;
+}
+
+/* --- Slides Movement --- */
+.slides {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+  height: 100%;
+}
+
+.slide {
+  min-width: 100%;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #121212;
+}
+
+/* --- Image Styling --- */
+.slideImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+
+
+
+
+
+/* --- Navigation Arrows --- */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.2); 
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, opacity 0.3s;
+  opacity: 0.8;
+}
+
+/* Arrow Hover Effect */
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.4);
+  opacity: 1;
+}
+
+.leftArrow {
+  left: 20px;
+}
+
+.rightArrow {
+  right: 20px;
+}
+
+/* --- Navigation Dots --- */
+.dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.3s, width 0.3s;
+}
+
+.activeDot {
+  background-color: white;
+  width: 28px;
+  border-radius: 5px;
+}
+
+
+@media (max-width: 960px) {
+  .carousel {
+    max-width: 95%;
+    height: 450px;
+    margin: 20px auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .carousel {
+    border-radius: 12px;
+    height: 300px;
+  }
+  .arrow {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+  }
+  .leftArrow {
+    left: 10px;
+  }
+  .rightArrow {
+    right: 10px;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+  .activeDot {
+    width: 20px;
+  }
+}
